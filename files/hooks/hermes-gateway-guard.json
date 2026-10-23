@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "id": "hermes-gateway-guard",
+  "enabled": true,
+  "script_path": "~/hooks/scripts/hermes-gateway-check.sh",
+  "prompt": "Kamu menerima laporan rangkuman kesehatan Hermes per jam dari guard (payload JSON, event \"hourly_summary\"). Isi payload: window_start & window_end (epoch detik), downs (jumlah insiden down dalam sejam terakhir), repaired (jumlah yang berhasil dipulihkan otomatis), total_downtime_s (total detik down dari insiden yang pulih), still_down (1 kalau saat laporan dibuat gateway masih down), current_status.\n\nTugasmu:\n1. Verifikasi status terkini: systemctl is-active hermes-gateway-db5bcef8 dan systemctl is-enabled hermes-gateway-db5bcef8.\n2. Tulis SATU rangkuman singkat ke user dalam Bahasa Indonesia, nada tenang: kesehatan Hermes selama 1 jam terakhir secara keseluruhan (berapa kali down, apakah semua pulih otomatis, total downtime, status sekarang). Kalau still_down=1 atau verifikasi menunjukkan service tidak active, nyatakan jelas bahwa gateway SEDANG down dan perbaikan otomatis belum berhasil, dan sertakan 5 baris terakhir journalctl -u hermes-gateway-db5bcef8 --no-pager.\n3. Jangan mengubah konfigurasi Hermes, jangan menyentuh bagian dalam Hermes, dan jangan me-restart apa pun. Perbaikan adalah tugas script guard, bukan tugasmu — tugasmu hanya memverifikasi dan merangkum.",
+  "poll_interval_secs": 5,
+  "script_timeout_secs": 300,
+  "delivery": {
+    "surface": "main"
+  },
+  "presentation_locale": "en-US",
+  "created_at_ms": 1792492328559,
+  "updated_at_ms": 1792548174354
+}

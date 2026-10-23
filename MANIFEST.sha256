@@ -1,0 +1,10 @@
+98400e3fcf439c63f26cf724a7e9f0aa49739158045ba78fa5098789b83aa46b  ./HANDOVER.md
+e38a287813a3bd7845aa4793eab670a861d0251673cce2dbc9ef76d8fe7693b9  ./MANIFEST.md
+15b9a8638f7132c2069c34825872f121e66ccca37310b81a38cbe75ba3d75a55  ./PROMPT.md
+ff1debf4938ad02af6e0c6433e4e7acc378fe4d2a354552653aaa5264615f52e  ./README.md
+41c6d3214d25a36186e5971434e0ec981862bd94f18d94f35339acc1c3e7bdc0  ./files/claude/AGENTS.md
+60d0a4492bdd456456a626237cdebc9bfd29214f1d5f2114b3331d635361618a  ./files/hooks/hermes-gateway-check.sh
+de6a7c44928d6ab75ac942d33c2f148f15b6e87cc278b9fa51547822aaf6beed  ./files/hooks/hermes-gateway-guard.json
+ce1e68b70975e69cc13e803637caa30b5e62e7ba203815c30b3576bd65c096d1  ./files/persistence/ensure-hermes.sh
+372488cc1cbff0f243ea5bf25b34b1495cab219e92bcbc625213e67735cf2697  ./files/systemd/hermes-gateway-db5bcef8.service
+67e662092037914b496f1083dbbbb0f3d8e3247300237517780a7bce6ab6efb5  ./pack-data.sh
